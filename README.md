@@ -1,9 +1,9 @@
-KantinKita
+## KantinKita
 
-1. Tujuan Proyek
+## 1. Tujuan Proyek
 KantinKita merupakan sistem informasi kantin yang dirancang untuk mempermudah proses pemesanan makanan, pencatatan transaksi, pengelolaan stok, dan pemantauan penjualan secara digital.
 
-2. Permasalahan Pengguna
+## 2. Permasalahan Pengguna
 Proses operasional kantin yang masih dilakukan secara manual dapat menimbulkan beberapa permasalahan, seperti:
 - Pencatatan transaksi yang kurang efisien.
 - Kesulitan mengetahui ketersediaan stok menu.
@@ -11,7 +11,7 @@ Proses operasional kantin yang masih dilakukan secara manual dapat menimbulkan b
 - Kesulitan memantau status pesanan.
 - Pengelola membutuhkan waktu lebih lama dalam membuat laporan penjualan.
 
-3. Ruang Lingkup Proyek
+## 3. Ruang Lingkup Proyek
 Fitur yang direncanakan dalam KantinKita meliputi:
 1. Login untuk kasir.
 2. Pengelolaan dan pencarian daftar menu.
@@ -21,7 +21,7 @@ Fitur yang direncanakan dalam KantinKita meliputi:
 6. Pengelolaan stok menu.
 7. Pembuatan laporan penjualan.
 
-4. Daftar Berkas Repositori
+## 4. Daftar Berkas Repositori
 - README.md : Dokumentasi utama proyek.
 - docs/visi-produk.md : Visi dan pengguna sasaran.
 - docs/ruang-lingkup.md : Ruang lingkup proyek.
@@ -33,10 +33,10 @@ Fitur yang direncanakan dalam KantinKita meliputi:
 
 Dokumentasi pada folder docs akan dikembangkan secara bertahap.
 
-5. Status Proyek
+## 5. Status Proyek
 Tahap persiapan repositori dan dokumentasi proyek.
 
-6. Pengguna Sasaran
+## 6. Pengguna Sasaran
 - Kasir kantin.
 - Mahasiswa.
 - Pemilik stan makanan.
