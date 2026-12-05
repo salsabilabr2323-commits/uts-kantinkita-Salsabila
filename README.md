@@ -1,4 +1,4 @@
- KantinKita
+KantinKita
 
 1. Tujuan Proyek
 KantinKita merupakan sistem informasi kantin yang dirancang untuk mempermudah proses pemesanan makanan, pencatatan transaksi, pengelolaan stok, dan pemantauan penjualan secara digital.
