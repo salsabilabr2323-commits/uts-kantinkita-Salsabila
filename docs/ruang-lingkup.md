@@ -12,5 +12,8 @@ Berikut fitur yang direncanakan untuk dikembangkan dalam proyek KantinKita:
 
 ## 2. Fitur yang Tidak Termasuk dalam Lingkup
 
-1. **Layanan Pengantaran Makanan:** Sistem belum mencakup layanan pengiriman pesanan ke lokasi mahasiswa.
-2. **Integrasi Pembayaran Otomatis dengan Bank:** Sistem belum menyediakan integrasi langsung dengan layanan perbankan atau payment gateway.
+1. **Layanan Pengantaran Makanan**  
+   Sistem belum mencakup layanan pengiriman pesanan ke lokasi mahasiswa. Fitur ini dikecualikan karena pengembangan layanan pengantaran membutuhkan pengelolaan kurir, penentuan rute, serta biaya operasional tambahan yang berada di luar fokus pengembangan awal KantinKita.
+
+2. **Integrasi Pembayaran Otomatis dengan Bank**  
+   Sistem belum menyediakan integrasi langsung dengan layanan perbankan atau payment gateway. Fitur ini belum diprioritaskan karena membutuhkan kerja sama dengan penyedia layanan pembayaran serta mekanisme keamanan transaksi tambahan.
